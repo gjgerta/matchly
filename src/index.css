@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    overscroll-behavior: none;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Wireframe elevated pill shadow matching PDF Pag. 4 & Pag. 6 */
+.wireframe-pill-shadow {
+  box-shadow: 0 3px 0 0 rgba(0, 0, 0, 0.16), 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.wireframe-card-shadow {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.wireframe-circle-shadow {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
+}

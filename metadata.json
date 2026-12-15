@@ -1,0 +1,6 @@
+{
+  "name": "matchly — Prototipo Interattivo",
+  "description": "Prototipo interattivo mobile per iPhone 17 dell'app social e annunci matchly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
